@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="bacomm_ground_floor">BACOMM GROUND FLOOR</string>
+    <string name="bacomm_second_floor">BACOMM SECOND FLOOR</string>
+    <string name="bacomm_third_floor">BACOMM THIRD FLOOR</string>
+    <string name="bacomm_fourth_floor">BACOMM FOURTH FLOOR</string>
+    <string name="bacomm_fifth_floor">BACOMM FIFTH FLOOR</string>
+</resources>
